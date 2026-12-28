@@ -24,6 +24,16 @@ Open the adoption link, follow the on-screen instructions, and select Bean Drago
 
 Spritesheet v2: 1536 × 2288 PNG, transparent RGBA, 192 × 208 cells, 9 animation states and 16 look directions.
 
+## 动画显示差异 / Animation availability
+
+> [!NOTE]
+> 手机端 ChatGPT 的 Dot 聊天顶部主要用豆龙作为头像，可能只展示少量动作（例如摸下巴的思考动作）。这不代表动画素材缺失。
+> 在支持 Pets 的电脑端 ChatGPT/Codex 中选择豆龙，可通过工作状态看到更多动作。实际播放的动作由客户端决定，并非随机播放全部九组。
+
+On mobile, the Dot chat header may play only a limited subset of the animations (such as a thinking pose). For more state-based animations, use Bean Dragon as a pet in a supported desktop ChatGPT/Codex interface. The application decides which animations to display.
+
+[ChatGPT Pets 官方说明 / Official documentation](https://learn.chatgpt.com/docs/pets)
+
 ## 文件 / Files
 
 - [spritesheet.png](spritesheet.png) — validated animated pet sprite atlas
